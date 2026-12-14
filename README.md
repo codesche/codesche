@@ -157,7 +157,8 @@
 <!-- 2026. 06. 22 수정1 -->
 ## ✎ Writes
 
-### Prior Experience
+<details>
+<summary><h3 style="display: inline;">Prior Experience</h3></summary>
 
 | Publish At | Title                                                                                                           | KeyWords                           |
 | :--------: | :-------------------------------------------------------------------------------------------------------------- | :--------------------------------- |
@@ -177,9 +178,12 @@
 |  2025.02   | [Springboot MSA 세팅 가이드](https://codesche.oopy.io/19dde3f7-e3a8-8016-be48-e0fc3babbab7)                     | `MSA`, `Springboot`                |
 |  2025.01   | [스프링 부트 3.2 매개변수 이름 인식 문제](https://codesche.oopy.io/183de3f7-e3a8-811a-910e-f49c5e94fc53)        | `Springboot 3.2`, `매개변수 인식`  |
 
+</details>
+
 <br/>
 
-### Study
+<details>
+<summary><h3 style="display: inline;">Study</h3></summary>
 
 | Publish At | Title                                                                                                                         | KeyWords                                 |
 | :--------: | :---------------------------------------------------------------------------------------------------------------------------- | :--------------------------------------- |
@@ -206,6 +210,8 @@
 |  2025.02   | [@Transactional(readOnly = true)](https://codesche.oopy.io/1a3de3f7-e3a8-808e-a0a5-e53e8e34d55e)                              | `트랜잭션`, `readOnly`                   |
 |  2025.01   | [지연로딩 vs 즉시로딩](https://codesche.oopy.io/183de3f7-e3a8-8151-a0a3-ecea8604472c)                                         | `지연로딩`, `즉시로딩`                   |
 |  2025.01   | [@Data 어노테이션 사용 가능?](https://codesche.oopy.io/183de3f7-e3a8-81f6-8290-fedf5eca794a)                                  | `@Data`                                  |
+
+</details>
 <!-- End -->
 
 <br/>
