@@ -180,8 +180,6 @@
 
 </details>
 
-<br/>
-
 <details>
 <summary><h3 style="display: inline;">Study</h3></summary>
 
