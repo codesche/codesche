@@ -35,8 +35,6 @@
 
 </details>
 
-<br/>
-
 <details>
   <summary><strong>🔽 온라인 활동</strong></summary>
 
