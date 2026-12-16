@@ -300,6 +300,6 @@
 ## 🧑🏻‍💻 Tech Blog & Contact
 <p>
   <a href="mailto:codesche@gmail.com"><img src="https://img.shields.io/badge/codesche@gmail.com-d14836?style=for-the-badge&logo=Gmail&logoColor=white&link=codesche@gmail.com"/></a>&nbsp&nbsp
-  <a href="https://codesche.oopy.io/"><img src="https://img.shields.io/badge/Tech%20Blog-11B48A?style=for-the-badge&logo=Vimeo&logoColor=white&link=https:[//tistory.com]https://codesche.oopy.io//@codesche"/></a>
+  <a href="https://codesche.com"><img src="https://img.shields.io/badge/Tech%20Blog-11B48A?style=for-the-badge&logo=Vimeo&logoColor=white&link=https:[//tistory.com]https://codesche.oopy.io//@codesche"/></a>
 </p>
 
